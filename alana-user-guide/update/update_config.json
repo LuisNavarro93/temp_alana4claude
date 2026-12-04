@@ -1,0 +1,20 @@
+{
+  "lst_sources": [
+    {
+      "str_name": "GitHub",
+      "str_manifest": "https://raw.githubusercontent.com/LuisNavarro93/temp_alana4claude/main/release/manifest.json",
+      "str_auth_env": null,
+      "str_auth_scheme": "token"
+    },
+    {
+      "str_name": "Shared folder",
+      "str_manifest": "<\\\\server\\share\\alana-user-guide\\manifest.json or /mnt/share/alana-user-guide/manifest.json>",
+      "str_auth_env": null,
+      "str_auth_scheme": null
+    }
+  ],
+  "int_check_interval_hours": 24,
+  "int_timeout_seconds": 10,
+  "int_backups_to_keep": 3,
+  "str_ca_bundle": null
+}

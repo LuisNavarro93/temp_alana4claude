@@ -1,0 +1,11 @@
+# IDE and Python caches
+.idea/
+__pycache__/
+*.pyc
+
+# Secrets
+.env
+credentials.py
+
+# Marks the maintainer's source copy so it never self-updates; must not be shipped
+alana-user-guide/MAINTAINER_COPY
