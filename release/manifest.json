@@ -1,0 +1,7 @@
+{
+  "str_version": "1.0.0",
+  "str_released": "2026-12-03",
+  "str_zip": "alana-user-guide-1.0.0.zip",
+  "str_sha256": "5bd23ee725769f8b3e3c8c8d0b6b5678d6b831d9008bcb06cdb7dbae4e2ae8c6",
+  "str_notes": "First release: getting started, wells and completions, production data, DCA forecasting, surveillance, FDP and economics, reports and maps, troubleshooting, legacy alanapy, glossary. Automatic update check: Claude offers new versions of this guide and installs them when you say yes."
+}
